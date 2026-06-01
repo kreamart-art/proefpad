@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Proefpad">
+  <rect width="512" height="512" rx="112" fill="#8BA888"/>
+  <path d="M102 389 Q 138 363 174 338 Q 210 312 246 287 Q 281 261 317 235 Q 358 204 399 174"
+        stroke="#FAF6F0" stroke-width="11" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <circle cx="102" cy="389" r="30" fill="#FAF6F0"/>
+  <circle cx="174" cy="338" r="30" fill="#FAF6F0"/>
+  <circle cx="246" cy="287" r="30" fill="#FAF6F0"/>
+  <circle cx="317" cy="235" r="30" fill="#FAF6F0"/>
+  <circle cx="399" cy="174" r="42" fill="#D98E73"/>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "name": "proefpad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proefpad — een Nederlandse, geruststellende metgezel voor de eerste hapjes.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "icons": "node scripts/gen-icons.mjs"
+  },
+  "dependencies": {
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  }
+}
